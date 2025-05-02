@@ -1,0 +1,15 @@
+{
+  "name": "mock-service",
+  "version": "0.0.1",
+  "description": "Mock service",
+  "main": "index.js",
+  "scripts": {
+    "static": "serve -p 5050 static",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "serve": "^14.2.4"
+  }
+}
